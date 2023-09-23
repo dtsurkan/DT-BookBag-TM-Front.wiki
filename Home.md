@@ -24,3 +24,4 @@ Headless CMS повністю відокремлює серверну части
 
 Headless CMS також особливо підходить для веб-сайтів, розроблених з використанням моделі JAMstack, де JavaScript, API та розмітка працюють разом, щоб зробити веб-розробку більш доступною та покращити взаємодію з користувачем.
 
+![comparison of monolithic decoupled and headless cms](https://d2zv2ciw0ln4h1.cloudfront.net/uploads/comparison_6545ec547f.png)
