@@ -218,4 +218,11 @@ PostgreSQL - це реляційна база даних з відкритим �
 
 `yart create next-app app-name --typescript`
 
+Після завершення встановлення:
+* Запустіть npm run dev або yarn dev або npm dev, щоб запустити сервер розробки на http://localhost:3000
+* Відвідайте http://localhost:3000, щоб переглянути свою програму
+* Відредагуйте pages/index.js і перегляньте оновлений результат у своєму браузері
+
+Далі відкрийте package.json і додайте такі скріпти:
+![pack_json_ex](https://github.com/dtsurkan/DT-BookBag-TM-Front/blob/main/pack_json_ex.png)
  
