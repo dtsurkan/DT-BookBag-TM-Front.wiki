@@ -1,1 +1,1 @@
-
+[План тестування Веб‐Cервіс BookBag](https://github.com/dtsurkan/DT-BookBag-TM-Front/wiki/%D0%9F%D0%BB%D0%B0%D0%BD-%D1%82%D0%B5%D1%81%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F-%D0%92%D0%B5%D0%B1%E2%80%90C%D0%B5%D1%80%D0%B2%D1%96%D1%81-BookBag)
