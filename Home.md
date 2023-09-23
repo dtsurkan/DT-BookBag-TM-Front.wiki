@@ -213,8 +213,8 @@ PostgreSQL - це реляційна база даних з відкритим �
 
 Щоб створити програму Next.js, відкрийте термінал, перейдіть у каталог, у якому ви хочете створити програму, і виконайте таку команду:
 
-`yart create next-app app-name
-#typescript
-yart create next-app app-name --typescript`
+`yart create next-app app-name`
+`#typescript`
+`yart create next-app app-name --typescript`
 
  
